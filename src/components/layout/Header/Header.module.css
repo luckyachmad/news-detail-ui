@@ -1,0 +1,50 @@
+.header {
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-light);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.headerInner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--accent-primary);
+    letter-spacing: -1px;
+}
+
+.nav ul {
+    display: flex;
+    gap: 24px;
+}
+
+.nav a {
+    font-weight: 500;
+    font-size: 15px;
+    color: var(--text-main);
+    transition: color 0.2s;
+}
+
+.nav a:hover {
+    color: var(--accent-primary);
+}
+
+.search button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+    }
+}
